@@ -4713,7 +4713,6 @@ cdn.etbs.store
 cdn.file6.goodid.com
 cdn.formfacade.com
 cdn.gomlab.com
-cdn.jsdelivr.net
 cdn.kuemeranti.store
 cdn.privatefile.host
 cdn.showopenai.com
@@ -8392,11 +8391,9 @@ girault.urge5783404.pro
 giravcomba.casa
 girnadvan.firebaseapp.com
 girnadvan.web.app
-gist.githubusercontent.com
 gistpad.com
 git.nightcord.ru
 gitdo.me
-gitlab.com
 giveawayaccountfreefire.vercel.app
 gj9ymi.webwave.dev
 gjckaevsdjzvhcu74edjchj-yrwadksdjfhwa87623ywesgv.teemill.com
@@ -13833,7 +13830,6 @@ p0.bonusrp.net
 p13rt.csb.app
 p3.zbjimg.com
 p307a1.webwave.dev
-p4-cywqe4triosp4-m6usgshememtc34m-if-v6exp3-v4.metric.gstatic.com
 p4.bonazaslot88.com
 p4v8c2z.pics
 p6tt6sy0.free.tryportwarp.cc
@@ -16362,7 +16358,6 @@ registroexclusivoenlinea.bcpzonaseguras.sbs
 registroheca.com.ar
 registropersonalbcp.site
 registrosdesolicitudbcp.site
-registry.npmjs.org
 regroup.na.chilipiper.com
 regular-fatturadomin1100980.pyla.com.co
 regularizarcpf-govbr.org
@@ -19723,7 +19718,6 @@ usajobsearchservifr.firebaseapp.com
 usajobsearchservifr.web.app
 usataxirs.com
 usddw.top
-use.fontawesome.com
 used-minnesota-classifieds.com
 user-boards.com
 user-logn-ledgr.weebly.com
@@ -20808,7 +20802,6 @@ www.connect.ce.seventure.fr
 www.cotopaxispolska.com
 www.dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
 www.drivewindows.com
-www.dropbox.com
 www.dvsspolska.com
 www.e25365.cc
 www.elegis-home.ilya-wordpress.ru
